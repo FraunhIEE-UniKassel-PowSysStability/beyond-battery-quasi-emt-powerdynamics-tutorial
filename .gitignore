@@ -1,0 +1,4 @@
+# This folder is published as a standalone repository: the executed notebook is the main deliverable and is tracked
+# (the project-level .gitignore excludes *.ipynb).
+!*.ipynb
+.ipynb_checkpoints/
